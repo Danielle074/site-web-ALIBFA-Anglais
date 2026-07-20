@@ -2,7 +2,7 @@
   <div class="services-page">
 
     <!-- ========================================================= -->
-    <!--  HERO – VISIBLE IMAGE, LIGHT OVERLAY                      -->
+    <!--  HERO – VISIBLE IMAGE, LIGHT OVERLAY                     -->
     <!-- ========================================================= -->
     <section
       class="relative text-white px-4 overflow-hidden min-h-[70vh] md:min-h-[80vh] flex items-center bg-primary/10"
@@ -30,12 +30,12 @@
             Our services
           </span>
           <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight drop-shadow-lg">
-            Tailored <br class="hidden sm:block" />
-            <span class="text-tertiary">solutions</span>
+            <span class="text-tertiary">Tailored</span> <br class="hidden sm:block" />
+            solutions
           </h1>
           <p class="mt-6 text-lg md:text-xl text-white/95 max-w-3xl mx-auto leading-relaxed drop-shadow-md">
-            Alibfa Solutions offers audit, compliance, and advisory services
-            to restore confidence and optimize your processes.
+            Alibfa Solutions provides audit, compliance and advisory engagements
+            to restore confidence and optimise your processes.
           </p>
           <div class="mt-8 flex flex-wrap justify-center gap-3">
             <span class="px-4 py-2 rounded-full bg-white/15 backdrop-blur-sm border border-white/20 text-sm drop-shadow-md">
@@ -45,7 +45,7 @@
               <i class="bx bx-check-circle mr-1 text-secondary"></i> Results‑driven approach
             </span>
             <span class="px-4 py-2 rounded-full bg-white/15 backdrop-blur-sm border border-white/20 text-sm drop-shadow-md">
-              <i class="bx bx-check-circle mr-1 text-secondary"></i> Full support
+              <i class="bx bx-check-circle mr-1 text-secondary"></i> End‑to‑end support
             </span>
           </div>
         </div>
@@ -53,7 +53,7 @@
     </section>
 
     <!-- ========================================================= -->
-    <!--  GENERAL INTRODUCTION                                     -->
+    <!--  GENERAL PRESENTATION                                   -->
     <!-- ========================================================= -->
     <section class="py-16 px-4 bg-white">
       <div class="container mx-auto max-w-5xl text-center">
@@ -64,8 +64,8 @@
           Targeted services for <span class="text-secondary">your challenges</span>
         </h2>
         <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto leading-relaxed">
-          Alibfa Solutions provides financial oversight, audit, and advisory services
-          to government agencies, nonprofit organizations, and financial institutions.
+          Alibfa Solutions provides financial oversight, audit and advisory services
+          to government agencies, non‑profit organisations and financial institutions.
         </p>
         <div class="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto">
           <div class="bg-primary/5 p-4 rounded-xl border border-primary/10">
@@ -78,66 +78,91 @@
           </div>
           <div class="bg-primary/5 p-4 rounded-xl border border-primary/10">
             <i class="bx bx-coin-stack text-3xl text-secondary"></i>
-            <p class="text-sm font-medium text-primary mt-1">Financial Services</p>
+            <p class="text-sm font-medium text-primary mt-1">Financial services</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ========================================================= -->
-    <!--  4 SERVICE AREAS (detailed cards)                        -->
+    <!--  4 SERVICE AREAS – IMAGE & MODAL VERSION                 -->
     <!-- ========================================================= -->
-    <section class="py-16 px-4 bg-senary">
-      <div class="container mx-auto max-w-6xl">
-        <div class="text-center mb-12">
-          <span class="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-medium tracking-wider uppercase mb-4">
+    <section class="py-24 px-6 md:px-12 relative overflow-hidden" style="background: linear-gradient(135deg, var(--color-senary) 0%, var(--color-quinary) 100%);">
+      <!-- Decorative effects -->
+      <div class="absolute top-0 right-0 w-96 h-96 rounded-full opacity-5" style="background-color: var(--color-primary);"></div>
+      <div class="absolute bottom-0 left-0 w-80 h-80 rounded-full opacity-5" style="background-color: var(--color-primary);"></div>
+
+      <div class="max-w-7xl mx-auto text-center relative z-10">
+        <div class="mb-12">
+          <span class="inline-block px-4 py-1 rounded-full text-xs font-semibold tracking-wider mb-4" style="background-color: rgba(41, 45, 108, 0.1); color: var(--color-primary);">
             Our areas of expertise
           </span>
-          <h2 class="text-3xl md:text-5xl font-bold text-primary">
-            Key <span class="text-secondary">service areas</span>
+          <h2 class="text-4xl md:text-5xl font-extrabold mb-4" style="color: var(--color-primary);">
+            Key <span style="color: var(--color-secondary);">service areas</span>
           </h2>
-          <p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
-            Tailored engagements to restore compliance and reduce risk.
+          <div class="w-20 h-1 mx-auto rounded-full" style="background-color: var(--color-primary);"></div>
+          <p class="text-gray-600 mt-6 max-w-2xl mx-auto">
+            Tailored engagements to restore compliance and reduce risks.
           </p>
         </div>
 
-        <div class="grid sm:grid-cols-2 gap-8">
-          <div
-            v-for="(service, index) in services"
-            :key="index"
-            class="bg-white p-8 rounded-3xl shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 group border-l-4"
-            :style="{ borderLeftColor: service.color }"
-          >
-            <div class="flex items-start gap-4">
-              <i :class="service.icon" class="text-5xl group-hover:scale-110 transition-transform duration-300" :style="{ color: service.color }"></i>
-              <div>
-                <h3 class="text-2xl font-bold text-primary group-hover:text-secondary transition-colors duration-300">
-                  {{ service.title }}
-                </h3>
-                <p class="text-sm text-gray-600 mt-2 leading-relaxed">
-                  {{ service.description }}
-                </p>
-                <ul class="mt-3 space-y-1.5 text-sm text-gray-600">
-                  <li v-for="(item, idx) in service.items" :key="idx" class="flex items-start gap-2">
-                    <i class="bx bx-check-circle text-secondary text-base mt-0.5"></i>
-                    <span>{{ item }}</span>
-                  </li>
-                </ul>
-                <div class="mt-4 p-3 bg-primary/5 rounded-xl border border-primary/10">
-                  <p class="text-xs font-medium text-primary">
-                    <i class="bx bx-bullseye text-secondary mr-1"></i>
-                    Objective: {{ service.objective }}
-                  </p>
-                </div>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+          <!-- Service card -->
+          <div v-for="(card, index) in serviceCards" :key="index" class="group cursor-pointer" @click="openServiceCard(card)">
+            <div class="relative h-80 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 group-hover:-translate-y-3">
+              <!-- Image -->
+              <img :src="card.img" class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-110" />
+              <!-- Overlay with gradient -->
+              <div class="absolute inset-0" style="background: linear-gradient(to top, var(--color-primary) 0%, transparent 50%);"></div>
+              <!-- Content -->
+              <div class="absolute bottom-0 left-0 right-0 p-6 text-left z-10">
+                <div class="text-4xl font-bold text-white/30 mb-2">{{ String(index + 1).padStart(2, '0') }}</div>
+                <h3 class="text-2xl font-bold text-white mb-2 drop-shadow-lg">{{ card.title }}</h3>
+                <div class="w-12 h-0.5 rounded-full mb-3" style="background-color: var(--color-secondary);"></div>
+                <p class="text-white/80 text-sm">{{ card.shortDescription }}</p>
               </div>
             </div>
           </div>
         </div>
       </div>
+
+      <!-- Service Modal -->
+      <transition name="fade">
+        <div v-if="selectedService" class="fixed inset-0 bg-black/10 bg-opacity-60 flex items-center justify-center z-50 p-4" @click.self="selectedService = null">
+          <div class="bg-white rounded-2xl shadow-2xl max-w-2xl w-full overflow-hidden relative animate-scaleIn">
+            <div class="relative h-48 overflow-hidden">
+              <img :src="selectedService.img" class="w-full h-full object-cover" />
+              <div class="absolute inset-0" style="background: linear-gradient(135deg, var(--color-primary) 0%, transparent 100%);"></div>
+              <button @click="selectedService = null" class="absolute top-4 right-4 bg-white/20 backdrop-blur-sm text-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-white/30 transition text-xl">
+                ✕
+              </button>
+            </div>
+            <div class="p-8">
+              <h3 class="text-3xl font-bold mb-4" style="color: var(--color-primary);">{{ selectedService.title }}</h3>
+              <p class="text-gray-600 mb-6">{{ selectedService.fullDescription }}</p>
+              <ul class="space-y-3">
+                <li v-for="(detail, i) in selectedService.details" :key="i" class="flex items-start gap-3">
+                  <svg class="w-5 h-5 mt-0.5 flex-shrink-0" style="color: var(--color-secondary);" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                  </svg>
+                  <span class="text-gray-700">{{ detail }}</span>
+                </li>
+              </ul>
+              <!-- Display objective -->
+              <div class="mt-6 p-4 bg-primary/5 rounded-xl border border-primary/10">
+                <p class="text-sm font-medium text-primary">
+                  <i class="bx bx-bullseye text-secondary mr-1"></i>
+                  Objective: {{ selectedService.objective }}
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </transition>
     </section>
 
     <!-- ========================================================= -->
-    <!--  OPERATIONAL STRENGTHS                                    -->
+    <!--  OPERATIONAL STRENGTHS                                  -->
     <!-- ========================================================= -->
     <section class="py-16 px-4 bg-white">
       <div class="container mx-auto max-w-6xl">
@@ -167,7 +192,7 @@
     </section>
 
     <!-- ========================================================= -->
-    <!--  HOW WE WORK & CONTRACT TYPES                             -->
+    <!--  HOW WE WORK & CONTRACT TYPES                           -->
     <!-- ========================================================= -->
     <section class="py-16 px-4 bg-senary">
       <div class="container mx-auto max-w-6xl">
@@ -220,7 +245,7 @@
     </section>
 
     <!-- ========================================================= -->
-    <!--  NAICS CODES                                              -->
+    <!--  NAICS CODES                                            -->
     <!-- ========================================================= -->
     <section class="py-16 px-4 bg-white">
       <div class="container mx-auto max-w-6xl">
@@ -229,10 +254,10 @@
             Classification
           </span>
           <h2 class="text-3xl md:text-5xl font-bold text-primary">
-            <span class="text-secondary">NAICS</span> codes
+            <span class="text-secondary">NAICS</span> Codes
           </h2>
           <p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
-            Our activity is referenced under the following codes.
+            Our business is referenced under the following codes.
           </p>
         </div>
 
@@ -251,16 +276,15 @@
     </section>
 
     <!-- ========================================================= -->
-    <!--  CALL TO ACTION                                           -->
+    <!--  CALL TO ACTION                                          -->
     <!-- ========================================================= -->
     <section class="py-16 px-4 bg-primary text-white">
       <div class="container mx-auto max-w-4xl text-center">
         <h2 class="text-3xl md:text-5xl font-bold mb-4">
-          Ready to <span class="text-tertiary">optimize</span> your processes?
+          Ready to <span class="text-tertiary">optimise</span> your processes?
         </h2>
         <p class="text-lg text-white/70 max-w-2xl mx-auto mb-8">
-          Contact us today to discuss your needs and discover how Alibfa Solutions
-          can support you.
+          Contact us today to discuss your needs and discover how Alibfa Solutions can support you.
         </p>
         <div class="flex flex-wrap justify-center gap-4">
           <router-link
@@ -283,92 +307,117 @@
 </template>
 
 <script setup lang="ts">
+import { ref } from 'vue'
+
 // ==============================================================
-// 1. IMPORT THE HERO IMAGE
+// 1. IMPORT HERO IMAGE
 // ==============================================================
 import heroImage from '@/assets/images/decouverte.jpg' // ← replace with your path
 
 // ==============================================================
-// 2. TYPED DATA
+// 2. IMPORT SERVICE IMAGES
+//    (replace with your own files)
+// ==============================================================
+import service1Img from '@/assets/images/header1.jpg'
+import service2Img from '@/assets/images/header2.jpg'
+import service3Img from '@/assets/images/header3.jpg'
+import service4Img from '@/assets/images/illustration.jpg'
+
+// ==============================================================
+// 3. TYPED DATA
 // ==============================================================
 
-interface Service {
-  icon: string
+// Interface for service cards (image version)
+interface ServiceCard {
+  img: string
   title: string
-  description: string
-  items: string[]
+  shortDescription: string
+  fullDescription: string
+  details: string[]
   objective: string
-  color: string
 }
 
-const services: Service[] = [
+// 4 service cards with images
+const serviceCards = ref<ServiceCard[]>([
   {
-    icon: 'bx bx-bar-chart-alt-2',
-    title: 'Internal Audit & Financial Review',
-    description: 'Full planning, transaction testing, weakness identification, and actionable reports.',
-    items: [
-      'Complete internal audit planning',
-      'Financial document review and testing',
+    img: service1Img,
+    title: 'Internal audit & financial review',
+    shortDescription: 'Full planning, transaction testing, weakness identification, and actionable reports.',
+    fullDescription: 'We conduct comprehensive internal audits, examining your financial and operational processes. We identify gaps, propose corrections, and help you implement robust controls.',
+    details: [
+      'Comprehensive internal audit planning',
+      'Review of financial documents and testing',
       'Identification of control weaknesses',
       'Reports with concrete recommendations'
     ],
-    objective: 'Identify what works and fix what doesn’t.',
-    color: '#47B06E'
+    objective: 'Identify what works and correct what doesn’t.'
   },
   {
-    icon: 'bx bx-search-alt',
-    title: 'Compliance Monitoring & Control Assessment',
-    description: 'Requirements mapping, policy and procedure evaluation, reconciliation testing.',
-    items: [
+    img: service2Img,
+    title: 'Compliance monitoring & control assessment',
+    shortDescription: 'Mapping of requirements, evaluation of policies and procedures, reconciliation testing.',
+    fullDescription: 'We help you navigate the maze of regulatory requirements. We map obligations, assess the effectiveness of your internal controls, and strengthen your compliance framework.',
+    details: [
       'Mapping of regulatory requirements',
-      'Assessment of policies and procedures',
-      'Verification of program records',
+      'Evaluation of policies and procedures',
+      'Verification of programme files',
       'Payment reconciliation testing'
     ],
-    objective: 'Strengthen compliance before the auditors arrive.',
-    color: '#292D6C'
+    objective: 'Strengthen compliance before auditors arrive.'
   },
   {
-    icon: 'bx bx-check-circle',
-    title: 'Audit Preparation & Organizational Readiness',
-    description: 'Readiness assessment, document organization, and training.',
-    items: [
-      'Readiness evaluation',
-      'Document organization and verification',
+    img: service3Img,
+    title: 'Audit preparation & organisational readiness',
+    shortDescription: 'Readiness assessment, organisation of supporting documents, and training.',
+    fullDescription: 'We prepare you to face external audits with confidence. We assess your readiness, organise your supporting files, and train your teams in best practices.',
+    details: [
+      'Readiness assessment',
+      'Organisation and verification of supporting documents',
       'Staff training and support',
-      'Management presentation'
+      'Presentation to management'
     ],
-    objective: 'Approach every audit with confidence and peace of mind.',
-    color: '#7B7FA1'
+    objective: 'Approach every audit with confidence and peace of mind.'
   },
   {
-    icon: 'bx bx-shield-quarter',
-    title: 'Risk Management & Strategic Advisory',
-    description: 'Risk identification and prioritization, remediation plans, and policy drafting.',
-    items: [
-      'Organizational risk identification',
-      'Financial exposure analysis',
-      'Remediation plan development',
-      'Internal policy drafting'
+    img: service4Img,
+    title: 'Risk management & strategic advisory',
+    shortDescription: 'Risk identification and prioritisation, remediation plans, and policy drafting.',
+    fullDescription: 'We turn risk management into a true performance driver. We identify key risks, develop action plans, and draft internal policies tailored to your organisation.',
+    details: [
+      'Identification of organisational risks',
+      'Analysis of financial exposure',
+      'Development of remediation plans',
+      'Drafting of internal policies'
     ],
-    objective: 'Turn risk management into a true performance lever.',
-    color: '#ABD9BC'
+    objective: 'Turn risk management into a true performance driver.'
   }
-]
+])
+
+// Selected service for modal
+const selectedService = ref<ServiceCard | null>(null)
+
+// Open modal function
+const openServiceCard = (card: ServiceCard) => {
+  selectedService.value = card
+}
+
+// ==============================================================
+// 4. OTHER DATA (unchanged)
+// ==============================================================
 
 const operationalPoints: string[] = [
   'Independent and objective assessments.',
-  'Results‑driven approach.',
+  'Results‑based approach.',
   'Technology‑assisted document analysis.',
   'Clear reports adapted to the audience.',
-  'Fast, efficient, and responsive project execution.'
+  'Fast, efficient and responsive project execution.'
 ]
 
 const contractTypes: string[] = [
   'Contracts below the micro‑purchase threshold',
-  'Simplified acquisition procedures',
+  'Contracts under simplified acquisition procedures',
   'Sole‑source or limited‑competition contracts',
-  'Task orders and blanket purchase agreements (BPAs)'
+  'Task orders and Blanket Purchase Agreements (BPA)'
 ]
 
 const missionSteps: string[] = [
@@ -387,13 +436,13 @@ const naicsCodes: NaicsCode[] = [
   { code: '541611', label: 'Administrative Management and General Management Consulting Services', color: '#47B06E' },
   { code: '541618', label: 'Other Management Consulting Services', color: '#292D6C' },
   { code: '561990', label: 'All Other Support Services', color: '#7B7FA1' },
-  { code: '518210', label: 'Data Processing, Hosting, and Related Services', color: '#ABD9BC' }
+  { code: '518210', label: 'Data Processing Services', color: '#ABD9BC' }
 ]
 </script>
 
 <style scoped>
 /* ============================================================
-   ANIMATIONS
+   PAGE ANIMATIONS
    ============================================================ */
 
 @keyframes fade-in-up {
@@ -409,6 +458,32 @@ const naicsCodes: NaicsCode[] = [
 
 .services-page section {
   animation: fade-in-up 0.8s ease-out forwards;
+}
+
+/* ============================================================
+   MODAL TRANSITIONS
+   ============================================================ */
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.3s ease;
+}
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
+
+.animate-scaleIn {
+  animation: scaleIn 0.3s ease forwards;
+}
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
 }
 
 /* ============================================================

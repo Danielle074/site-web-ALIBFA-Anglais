@@ -2,7 +2,7 @@
   <div class="home-page">
 
     <!-- ========================================================= -->
-    <!--  HERO CAROUSEL – 3 images that auto‑slide                 -->
+    <!--  HERO CAROUSEL – 3 images auto-slide                      -->
     <!-- ========================================================= -->
     <section class="relative h-[70vh] md:h-[80vh] lg:h-[90vh] overflow-hidden">
       <!-- Carousel images -->
@@ -87,7 +87,7 @@
     </section>
 
     <!-- ========================================================= -->
-    <!--  TAGLINE BANNER – "10+ years of experience"              -->
+    <!--  TAGLINE BANNER – "Over 10 years of experience"          -->
     <!-- ========================================================= -->
     <section class="bg-primary text-white py-12 px-4 border-t border-white/5">
       <div class="container mx-auto max-w-6xl">
@@ -115,7 +115,7 @@
     </section>
 
     <!-- ========================================================= -->
-    <!--  INTRO – Alibfa in a few words                            -->
+    <!--  INTRODUCTION – Alibfa in a few words                    -->
     <!-- ========================================================= -->
     <section class="py-16 px-4 bg-white">
       <div class="container mx-auto max-w-5xl">
@@ -124,7 +124,7 @@
             Our philosophy
           </span>
           <h2 class="text-3xl md:text-5xl font-bold text-primary">
-            Solutions, <span class="text-secondary">not just staff</span>
+            Solutions, <span class="text-secondary">not just personnel</span>
           </h2>
           <p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
             Alibfa Solutions LLC provides targeted audit remediation and compliance enhancement services.
@@ -135,13 +135,13 @@
           <div>
             <p class="text-gray-700 leading-relaxed">
               We support <strong class="text-primary">government agencies</strong>,
-              <strong class="text-primary">nonprofit organizations</strong>, and
+              <strong class="text-primary">non‑profit organizations</strong> and
               <strong class="text-primary">financial institutions</strong> facing:
             </p>
             <ul class="mt-4 space-y-2 text-gray-700">
               <li class="flex items-start gap-3">
                 <i class="bx bx-error-circle text-secondary text-xl mt-0.5"></i>
-                <span>regulatory compliance gaps</span>
+                <span>regulatory compliance issues</span>
               </li>
               <li class="flex items-start gap-3">
                 <i class="bx bx-error-circle text-secondary text-xl mt-0.5"></i>
@@ -149,14 +149,12 @@
               </li>
               <li class="flex items-start gap-3">
                 <i class="bx bx-error-circle text-secondary text-xl mt-0.5"></i>
-                <span>financial reporting shortcomings</span>
+                <span>financial reporting gaps</span>
               </li>
             </ul>
             <p class="mt-6 text-gray-700 leading-relaxed bg-tertiary/10 p-6 rounded-2xl border border-tertiary/20">
               <i class="bx bx-check-circle text-secondary mr-2"></i>
-              <strong>Alibfa Solutions</strong> implements clearly defined, results‑oriented
-              remediation engagements to restore compliance and reduce organizational
-              and financial risk within agreed timelines.
+              <strong>Alibfa Solutions</strong> delivers clearly defined, results‑oriented remediation engagements to restore compliance and reduce organisational and financial risks within agreed timeframes.
             </p>
           </div>
           <div class="grid grid-cols-2 gap-4">
@@ -181,54 +179,85 @@
       </div>
     </section>
 
-    <!-- ========================================================= -->
-    <!--  SERVICES – 4 cards                                       -->
-    <!-- ========================================================= -->
-    <section class="py-16 px-4 bg-senary">
-      <div class="container mx-auto max-w-6xl">
-        <div class="text-center mb-12">
-          <span class="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-medium tracking-wider uppercase mb-4">
-            Our services
-          </span>
-          <h2 class="text-3xl md:text-5xl font-bold text-primary">
-            Key service areas
-          </h2>
-          <p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
-            Tailored engagements to restore compliance and reduce risk
-          </p>
-        </div>
+<!-- ========================================================= -->
+<!--  SERVICES – enhanced version with your colours           -->
+<!-- ========================================================= -->
+<section class="py-24 px-6 md:px-12 relative overflow-hidden" style="background: linear-gradient(135deg, var(--color-senary) 0%, var(--color-quinary) 100%);">
+  <!-- Decorative effects -->
+  <div class="absolute top-0 right-0 w-96 h-96 rounded-full opacity-5" style="background-color: var(--color-primary);"></div>
+  <div class="absolute bottom-0 left-0 w-80 h-80 rounded-full opacity-5" style="background-color: var(--color-primary);"></div>
 
-        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          <div
-            v-for="(service, index) in services"
-            :key="index"
-            class="bg-white p-6 rounded-2xl shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 group border-t-4"
-            :style="{ borderTopColor: service.color }"
-          >
-            <i :class="service.icon" class="text-5xl mb-3 group-hover:scale-110 transition-transform duration-300 block" :style="{ color: service.color }"></i>
-            <h3 class="text-xl font-semibold text-primary group-hover:text-secondary transition-colors duration-300">
-              {{ service.title }}
-            </h3>
-            <p class="text-gray-600 text-sm mt-2 leading-relaxed">
-              {{ service.desc }}
-            </p>
-            <div class="mt-4 text-xs text-primary/60">
-              <span class="font-medium">Objective:</span> {{ service.objective }}
-            </div>
+  <div class="max-w-7xl mx-auto text-center relative z-10">
+    <div class="mb-12">
+      <span class="inline-block px-4 py-1 rounded-full text-xs font-semibold tracking-wider mb-4" style="background-color: rgba(41, 45, 108, 0.1); color: var(--color-primary);">
+        OUR SERVICES
+      </span>
+      <h2 class="text-4xl md:text-5xl font-extrabold mb-4" style="color: var(--color-primary);">
+        Key service areas
+      </h2>
+      <div class="w-20 h-1 mx-auto rounded-full" style="background-color: var(--color-primary);"></div>
+      <p class="text-gray-600 mt-6 max-w-2xl mx-auto">
+        Tailored engagements to restore compliance and reduce risks
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+      <!-- Service card -->
+      <div v-for="(card, index) in serviceCards" :key="index" class="group cursor-pointer" @click="openServiceCard(card)">
+        <div class="relative h-80 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 group-hover:-translate-y-3">
+          <!-- Image -->
+          <img :src="card.img" class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-110" />
+          <!-- Overlay with gradient -->
+          <div class="absolute inset-0" style="background: linear-gradient(to top, var(--color-primary) 0%, transparent 50%);"></div>
+          <!-- Content -->
+          <div class="absolute bottom-0 left-0 right-0 p-6 text-left z-10">
+            <div class="text-4xl font-bold text-white/30 mb-2">{{ String(index + 1).padStart(2, '0') }}</div>
+            <h3 class="text-2xl font-bold text-white mb-2 drop-shadow-lg">{{ card.title }}</h3>
+            <div class="w-12 h-0.5 rounded-full mb-3" style="background-color: var(--color-secondary);"></div>
+            <p class="text-white/80 text-sm">{{ card.shortDescription }}</p>
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </div>
+
+  <!-- Service Modal -->
+  <transition name="fade">
+    <div v-if="selectedService" class="fixed inset-0 bg-black/10 bg-opacity-60 flex items-center justify-center z-50 p-4" @click.self="selectedService = null">
+      <div class="bg-white rounded-2xl shadow-2xl max-w-2xl w-full overflow-hidden relative animate-scaleIn">
+        <div class="relative h-48 overflow-hidden">
+          <img :src="selectedService.img" class="w-full h-full object-cover" />
+          <div class="absolute inset-0" style="background: linear-gradient(135deg, var(--color-primary) 0%, transparent 100%);"></div>
+          <button @click="selectedService = null" class="absolute top-4 right-4 bg-white/20 backdrop-blur-sm text-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-white/30 transition text-xl">
+            ✕
+          </button>
+        </div>
+        <div class="p-8">
+          <h3 class="text-3xl font-bold mb-4" style="color: var(--color-primary);">{{ selectedService.title }}</h3>
+          <p class="text-gray-600 mb-6">{{ selectedService.fullDescription }}</p>
+          <ul class="space-y-3">
+            <li v-for="(detail, i) in selectedService.details" :key="i" class="flex items-start gap-3">
+              <svg class="w-5 h-5 mt-0.5 flex-shrink-0" style="color: var(--color-secondary);" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+              </svg>
+              <span class="text-gray-700">{{ detail }}</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </transition>
+</section>
 
     <!-- ========================================================= -->
-    <!--  WHY ALIBFA                                               -->
+    <!--  WHY ALIBFA                                              -->
     <!-- ========================================================= -->
     <section class="py-16 px-4 bg-white">
       <div class="container mx-auto max-w-6xl">
         <div class="grid lg:grid-cols-2 gap-12 items-center">
           <div>
             <span class="inline-block px-4 py-1.5 rounded-full bg-secondary/10 text-secondary text-sm font-medium tracking-wider uppercase mb-4">
-              Why Alibfa Solutions?
+              Why Alibfa Solutions ?
             </span>
             <h2 class="text-3xl md:text-5xl font-bold text-primary mb-6">
               Results above all
@@ -250,7 +279,7 @@
           </div>
           <div class="bg-linear-to-br from-primary/5 to-tertiary/10 p-8 rounded-3xl border border-primary/10">
             <h3 class="text-2xl font-bold text-primary mb-4">How Alibfa works</h3>
-            <p class="text-gray-600 text-sm mb-4">Types of contracts we support:</p>
+            <p class="text-gray-600 text-sm mb-4">Supported contract types :</p>
             <ul class="space-y-2 text-sm text-gray-700">
               <li class="flex items-center gap-2">
                 <i class="bx bx-check-circle text-secondary"></i>
@@ -258,7 +287,7 @@
               </li>
               <li class="flex items-center gap-2">
                 <i class="bx bx-check-circle text-secondary"></i>
-                Simplified acquisition procedures
+                Contracts under simplified acquisition procedures
               </li>
               <li class="flex items-center gap-2">
                 <i class="bx bx-check-circle text-secondary"></i>
@@ -266,11 +295,11 @@
               </li>
               <li class="flex items-center gap-2">
                 <i class="bx bx-check-circle text-secondary"></i>
-                Task orders and blanket purchase agreements (BPAs)
+                Task orders and Blanket Purchase Agreements (BPA)
               </li>
             </ul>
             <div class="mt-6 p-4 bg-primary/5 rounded-xl border border-primary/10">
-              <p class="text-sm text-gray-600 font-medium">Every engagement starts with:</p>
+              <p class="text-sm text-gray-600 font-medium">Every engagement starts with :</p>
               <ul class="mt-2 flex flex-wrap gap-2">
                 <span class="px-3 py-1 text-xs rounded-full bg-primary/10 text-primary">
                   <i class="bx bx-target-lock mr-1"></i> Defined scope
@@ -289,7 +318,7 @@
     </section>
 
     <!-- ========================================================= -->
-    <!--  OPERATIONAL STRENGTHS + NAICS                            -->
+    <!--  OPERATIONAL STRENGTHS + NAICS                           -->
     <!-- ========================================================= -->
     <section class="py-16 px-4 bg-primary/5">
       <div class="container mx-auto max-w-6xl">
@@ -336,7 +365,7 @@
     </section>
 
     <!-- ========================================================= -->
-    <!--  CONTACT – Card with Fanta Cisse                          -->
+    <!--  CONTACT – Card with Fanta Cisse                         -->
     <!-- ========================================================= -->
     <section class="py-16 px-4 bg-primary text-white">
       <div class="container mx-auto max-w-4xl text-center">
@@ -347,7 +376,7 @@
           Let's talk about your project
         </h2>
         <p class="text-lg text-white/70 max-w-2xl mx-auto mb-8">
-          We are here to listen to your specific needs.
+          We're here to listen and address your specific needs.
         </p>
 
         <div class="bg-white/10 backdrop-blur-sm p-8 rounded-3xl border border-white/20 max-w-2xl mx-auto">
@@ -430,76 +459,119 @@ const slides = ref<Slide[]>([
   {
     image: hero2,
     title: 'Strategic Advisory',
-    description: 'Reduce risk and improve performance',
+    description: 'Reduce risks and improve performance',
     badge: 'Performance',
     badgeIcon: 'bx bx-bar-chart-alt-2'
   },
   {
     image: hero3,
     title: 'Audit Readiness',
-    description: 'Approach every audit with confidence and peace of mind',
+    description: 'Face every audit with confidence and peace of mind',
     badge: 'Assurance',
     badgeIcon: 'bx bx-check-circle'
   }
 ])
 
-// Services
-interface Service {
-  icon: string
+// ==============================================================
+// SERVICES – DATA FOR KM360‑STYLE CARDS
+// ==============================================================
+// Import images (adapt to your own files)
+// If you don't have images yet, you can use placeholders or solid colours.
+// I'm keeping the imports as they are; replace with your own images.
+import service1 from '@/assets/images/apropos.jpg'
+import service2 from '@/assets/images/contrat.jpg'
+import service3 from '@/assets/images/decouverte.jpg'
+import service4 from '@/assets/images/illustration.jpg'
+
+interface ServiceCard {
+  img: string
   title: string
-  desc: string
-  objective: string
-  color: string
+  shortDescription: string
+  fullDescription: string
+  details: string[]
 }
 
-const services = ref<Service[]>([
+const serviceCards = ref<ServiceCard[]>([
   {
-    icon: 'bx bx-bar-chart-alt-2',
-    title: 'Internal Audit & Financial Review',
-    desc: 'Full planning, transaction testing, weakness identification, and actionable reports.',
-    objective: 'Identify what works and fix what doesn’t.',
-    color: '#47B06E'
+    img: service1,
+    title: 'Internal audit & financial review',
+    shortDescription: 'Full planning, transaction testing, weakness identification, and actionable reports.',
+    fullDescription: 'We conduct comprehensive internal audits, examining your financial and operational processes. We identify gaps, propose corrections, and help you implement robust controls.',
+    details: [
+      'Detailed audit engagement planning',
+      'Transaction testing and control evaluation',
+      'Clear reports with concrete recommendations',
+      'Support in implementing corrective actions'
+    ]
   },
   {
-    icon: 'bx bx-search-alt',
-    title: 'Compliance Monitoring',
-    desc: 'Requirements mapping, control assessment, and file verification.',
-    objective: 'Strengthen compliance before the auditors arrive.',
-    color: '#292D6C'
+    img: service2,
+    title: 'Compliance monitoring',
+    shortDescription: 'Mapping of requirements, control assessment, and record verification.',
+    fullDescription: 'We help you navigate the maze of regulatory requirements. We map obligations, assess the effectiveness of your internal controls, and strengthen your compliance framework.',
+    details: [
+      'Identification of applicable standards',
+      'Evaluation of existing controls',
+      'Proposal of corrective measures',
+      'Ongoing regulatory watch'
+    ]
   },
   {
-    icon: 'bx bx-check-circle',
-    title: 'Audit Preparation',
-    desc: 'Readiness assessment, document organization, and training.',
-    objective: 'Approach every audit with confidence and peace of mind.',
-    color: '#7B7FA1'
+    img: service3,
+    title: 'Audit preparation',
+    shortDescription: 'Readiness assessment, organisation of supporting documents, and training.',
+    fullDescription: 'We prepare you to face external audits with confidence. We assess your readiness, organise your supporting files, and train your teams in best practices.',
+    details: [
+      'Preparation audit (gap analysis)',
+      'Organisation and digitisation of supporting documents',
+      'Team training on audit procedures',
+      'Mock audit to test your resilience'
+    ]
   },
   {
-    icon: 'bx bx-error-circle',
-    title: 'Risk Management & Advisory',
-    desc: 'Risk identification, remediation plans, and internal policy drafting.',
-    objective: 'Turn risk management into a true performance lever.',
-    color: '#ABD9BC'
+    img: service4,
+    title: 'Risk management & advisory',
+    shortDescription: 'Risk identification, remediation plans, and drafting of internal policies.',
+    fullDescription: 'We turn risk management into a true performance driver. We identify key risks, develop action plans, and draft internal policies tailored to your organisation.',
+    details: [
+      'Mapping of operational and financial risks',
+      'Development of remediation plans',
+      'Drafting of policies and procedures',
+      'Support in implementation'
+    ]
   }
 ])
 
+// ==============================================================
+// MODAL LOGIC
+// ==============================================================
+const selectedService = ref<ServiceCard | null>(null)
+
+const openServiceCard = (card: ServiceCard) => {
+  selectedService.value = card
+}
+
+// ==============================================================
+// OTHER DATA (unchanged structure)
+// ==============================================================
+
 // Why Alibfa
 const pourquoi = ref([
-  'Results first – not hourly billing.',
+  'Results first, not hourly billing.',
   'High‑level expertise on every project.',
-  'Clear deliverables tailored for decision‑makers.',
-  'Practical support from beginning to end.',
-  'Strong knowledge of the public sector and nonprofits.',
-  'More than 10 years of recognized audit experience.'
+  'Clear deliverables suited to decision‑makers.',
+  'Practical support from start to finish.',
+  'Solid knowledge of the public sector and non‑profit organisations.',
+  'Over 10 years of recognised experience in the audit field.'
 ])
 
 // Operational strengths
 const pointsForts = ref([
   'Independent and objective assessments.',
-  'Results‑driven approach.',
+  'Results‑based approach.',
   'Technology‑assisted document analysis.',
   'Clear reports adapted to the audience.',
-  'Fast, efficient, and responsive project execution.'
+  'Fast, efficient and responsive project execution.'
 ])
 
 // NAICS codes
@@ -507,7 +579,7 @@ const naicsCodes = ref([
   { code: '541611', label: 'Administrative Management and General Management Consulting Services', color: '#47B06E' },
   { code: '541618', label: 'Other Management Consulting Services', color: '#292D6C' },
   { code: '561990', label: 'All Other Support Services', color: '#7B7FA1' },
-  { code: '518210', label: 'Data Processing, Hosting, and Related Services', color: '#ABD9BC' }
+  { code: '518210', label: 'Data Processing Services', color: '#ABD9BC' }
 ])
 
 // ==============================================================
@@ -594,6 +666,30 @@ onBeforeUnmount(() => {
    ============================================================ */
 .carousel-transition {
   transition: all 1s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ============================================================
+   MODAL TRANSITIONS
+   ============================================================ */
+.fade-enter-active, .fade-leave-active {
+  transition: opacity 0.3s ease;
+}
+.fade-enter-from, .fade-leave-to {
+  opacity: 0;
+}
+
+.animate-scaleIn {
+  animation: scaleIn 0.3s ease forwards;
+}
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
 }
 
 /* ============================================================
