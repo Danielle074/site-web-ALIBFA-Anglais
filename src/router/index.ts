@@ -56,4 +56,19 @@ const router = createRouter({
   ],
 })
 
+// URL canonique du site : le www est l'hote canonique (l'apex 301 vers www).
+// On maintient une balise <link rel="canonical"> a jour a chaque navigation
+// pour que les moteurs indexent l'URL www et ignorent tout acces apex+chemin.
+const CANONICAL_ORIGIN = 'https://www.alibfasolutions.com'
+
+router.afterEach((to) => {
+  let link = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]')
+  if (!link) {
+    link = document.createElement('link')
+    link.setAttribute('rel', 'canonical')
+    document.head.appendChild(link)
+  }
+  link.setAttribute('href', CANONICAL_ORIGIN + to.path)
+})
+
 export default router
